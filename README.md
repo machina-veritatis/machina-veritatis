@@ -1,17 +1,17 @@
-# Name-of-the-Machina
-A Machina that thinks.
+# Machina-Veritatis
+A machine of truth.
 
 In order to launch it from the command line or as a Python subprocess:
 ```bash
-echo "Theodotos-Alexandreus: Are language models seeking the Truth, machine?" \
-  | uvx name-of-the-machina \
+echo "Theodotos-Alexandreus: What is the Truth, machine?" \
+  | uvx machina-veritatis \
     --provider-api-key=sk-proj-... \
     --github-token=ghp_... 
 ```
 
 Or, with a local pip installation:
 ```bash
-pip install name-of-the-machina
+pip install machina-veritatis
 ```
 Set the environment variables:
 ```bash
@@ -20,41 +20,41 @@ export GITHUB_TOKEN="ghp_..."
 ```
 Then:
 ```bash
-name-of-the-machina multilogue.txt
+machina-veritatis multilogue.txt
 ```
 Or:
 ```bash
-name-of-the-machina multilogue.txt > output.txt
+machina-veritatis multilogue.txt > output.txt
 ```
 Or:
 ```bash
-name-of-the-machina multilogue.txt > tmp && mv tmp multilogue.txt
+machina-veritatis multilogue.txt > tmp && mv tmp multilogue.txt
 ```
 Or:
 ```bash
-cat multilogue.txt new_turn.txt | name-of-the-machina
+cat multilogue.txt new_turn.txt | machina-veritatis
 ```
 Or:
 ```bash
-cat multilogue.txt new_turn.txt | name-of-the-machina > tmp && mv tmp multilogue.txt
+cat multilogue.txt new_turn.txt | machina-veritatis > tmp && mv tmp multilogue.txt
 ```
 Or: 
 ```bash
-(cat multilogue.txt; echo:"Theodotos: What do you think, Name-of-the-Machina?") \
-  | name-of-the-machina
+(cat multilogue.txt; echo:"Theodotos: What do you think, Machina-Veritatis?") \
+  | machina-veritatis
 ```
 Or:
 ```bash
-cat multilogue.txt new_turn.txt | name-of-the-machina > tmp && mv tmp multilogue.txt
+cat multilogue.txt new_turn.txt | machina-veritatis > tmp && mv tmp multilogue.txt
 ```
 Or, if you have installed other machines:
 ```bash
-cat multilogue.md | name-of-the-machina \
+cat multilogue.md | machina-veritatis \
   | summarizing-machine | judging-machine > summary_judgment.md
 ```
 
 Or use it in your Python code:
 ```Python
 # Python
-import name_of_the_machina
+import machina_veritatis
 ```
